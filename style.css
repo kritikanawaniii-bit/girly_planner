@@ -1,0 +1,53 @@
+:root{
+  --bg: #fff5fb;
+  --card: #ffffff;
+  --txt: #3a2f36;
+  --muted: #8a6f82;
+  --accent: #ff8fb4;
+}
+
+/* Themes */
+body.theme-girly{ --bg:#fff5fb; --accent:#ff7fbf; background:linear-gradient(180deg,#fff6fb,#fff); }
+body.theme-calm{ --bg:#f6fbff; --accent:#7fbfff; background:linear-gradient(180deg,#f8fdff,#fff); }
+body.theme-glitter{ --bg:#fffaf8; --accent:#ffd36b; background:linear-gradient(180deg,#fffaf8,#fff); }
+
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;font-family:Poppins,system-ui,Arial;color:var(--txt);background:var(--bg)}
+.container{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:28px}
+.card{width:920px;max-width:96%;background:var(--card);border-radius:20px;padding:22px;box-shadow:0 10px 30px rgba(60,40,60,0.08)}
+header{display:flex;align-items:center;gap:12px}
+.title{font-family:Pacifico;margin:0;font-size:28px;color:var(--accent)}
+.theme-box{margin-left:auto;display:flex;align-items:center;gap:8px}
+.theme-box select{padding:8px 10px;border-radius:10px;border:1px solid rgba(0,0,0,0.06)}
+
+.panel{background:rgba(255,255,255,0.9);padding:14px;border-radius:14px;margin-top:16px}
+.user-form{display:flex;gap:10px;align-items:center}
+.user-form input{padding:10px 12px;border-radius:10px;border:1px solid rgba(0,0,0,0.06)}
+.user-form button{background:var(--accent);border:none;color:white;padding:10px 12px;border-radius:10px;cursor:pointer}
+.welcome-text{margin-top:10px;color:var(--muted);font-size:14px}
+
+.date-row{display:flex;gap:8px;align-items:center;margin-top:8px}
+.date-row input{padding:8px;border-radius:8px;border:1px solid rgba(0,0,0,0.06)}
+.today-btn{background:transparent;border:1px solid rgba(0,0,0,0.06);padding:8px;border-radius:8px;cursor:pointer}
+
+.add-row{display:flex;gap:8px;margin-top:12px}
+.add-row input{flex:1;padding:10px;border-radius:10px;border:1px solid rgba(0,0,0,0.06)}
+.add-row button{background:var(--accent);border:none;color:white;padding:10px 14px;border-radius:10px;cursor:pointer}
+
+.tasks{margin-top:12px;display:flex;flex-direction:column;gap:8px}
+.task-row{display:flex;align-items:center;gap:10px;padding:10px;border-radius:12px;background:linear-gradient(180deg,#fff,#f9f7fb);border:1px solid rgba(0,0,0,0.04)}
+.task-row.done{filter:grayscale(40%) blur(2px);opacity:0.6}
+.task-text{flex:1}
+.task-actions{display:flex;gap:8px}
+.small-trash{background:transparent;border:none;cursor:pointer;font-size:14px;padding:6px}
+.clear-btn{margin-top:12px;background:#eee;border:1px solid rgba(0,0,0,0.05);padding:8px 12px;border-radius:10px;cursor:pointer}
+
+/* glitter sparkle — only visible for glitter theme */
+body.theme-glitter .card::after{
+  content:'';position:absolute;left:0;right:0;top:0;bottom:0;border-radius:20px;pointer-events:none;background-image:radial-gradient(circle at 10% 20%, rgba(255,255,255,0.6) 0, rgba(255,255,255,0) 10%), radial-gradient(circle at 80% 60%, rgba(255,255,255,0.5) 0, rgba(255,255,255,0) 12%);mix-blend-mode:screen;opacity:0.9}
+
+/* responsive */
+@media (max-width:720px){
+  .user-form{flex-direction:column;align-items:stretch}
+  header{flex-direction:column;align-items:flex-start}
+}

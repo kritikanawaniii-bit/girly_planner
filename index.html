@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Girly Planner ✨</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Pacifico&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="theme-girly">
+
+  <div class="container">
+
+    <header>
+      <h1 class="title">💖 Cute Daily Planner 💖</h1>
+      <div class="theme-box">
+        <label>Select Theme:</label>
+        <select id="themeSelect">
+          <option value="girly">Girly Pink</option>
+          <option value="calm">Calm Soft</option>
+          <option value="glitter">Glittery Sparkle</option>
+        </select>
+      </div>
+    </header>
+
+    <!-- USER INFO SECTION -->
+    <section class="panel">
+      <h2>Enter Your Details ✨</h2>
+      <div class="user-form">
+        <input type="text" id="userName" placeholder="Your Name" />
+        <input type="number" id="userAge" placeholder="Age" />
+        <button id="saveUserBtn">Save</button>
+      </div>
+      <p id="userWelcome" class="welcome-text"></p>
+    </section>
+
+
+    <!-- TASK PLANNER SECTION -->
+    <section class="panel">
+      <h2 id="plannerTitle">Your To‑Do List ✨</h2>
+
+      <div class="date-row">
+        <input type="date" id="datePicker">
+        <button id="todayBtn">Today</button>
+      </div>
+
+      <div class="tasks" id="tasksList"></div>
+
+      <div class="add-row">
+        <input type="text" id="newTaskInput" placeholder="Write a task...">
+        <button id="addTaskBtn">Add</button>
+      </div>
+
+      <button id="clearBtn" class="clear-btn">Clear All Data</button>
+    </section>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
